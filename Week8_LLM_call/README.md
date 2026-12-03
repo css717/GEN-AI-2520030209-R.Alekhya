@@ -1,0 +1,3 @@
+# Week 8 - Scaled Dot-Product & Multi-Head Attention
+
+This project implements the core attention mechanisms used in Transformer models with PyTorch. It defines a `scaled_dot_product_attention` function with optional causal masking to compute attention weights and value outputs, and a `MultiHeadAttention` module (`nn.Module`) that projects input embeddings into Query, Key, and Value tensors, splits them across multiple heads, applies scaled dot-product attention, and combines the results through a final linear output layer. Running `main.py` demonstrates both mechanisms on sample random tensors and prints the resulting shapes, attention weights, and output tensors.
