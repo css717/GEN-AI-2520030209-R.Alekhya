@@ -1,0 +1,3 @@
+# Week 9 - BERT vs GPT-2 Real Attention Visualization
+
+This project compares how encoder-based (`bert-base-uncased`) and decoder-based (`gpt2`) Transformer models distribute self-attention across tokens using PyTorch, Hugging Face Transformers, Matplotlib, and Seaborn. Given an input sentence (defaulting to `"A cat likes to have"`), `Week9.ipynb` loads both pretrained models with eager attention (`attn_implementation="eager"`), extracts post-softmax attention weights from the final layer, prints the tokenized sequences and attention tensor shapes, and plots annotated attention heatmaps illustrating BERT's bidirectional attention alongside GPT-2's causal masking.
